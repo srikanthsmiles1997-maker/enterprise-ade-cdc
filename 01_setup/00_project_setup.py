@@ -3,7 +3,7 @@
 # [tool.databricks.environment]
 # environment_version = "5"
 # ///
-# Cell 1: Create the Unity Catalog catalog inside the existing ADLS root.
+# Cell 1: Create the Unity Catalog catalog inside the existing ADLS root....
 def create_catalog():
     spark.sql("""
         CREATE CATALOG IF NOT EXISTS enterprise_cdc_catalog
